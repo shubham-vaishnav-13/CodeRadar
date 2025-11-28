@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426195166072",
+    "project_id": "coderadar-8df62",
+    "storage_bucket": "coderadar-8df62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426195166072:android:24705e75a4243f809c5e8d",
+        "android_client_info": {
+          "package_name": "com.example.coderadar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZXIlezzzg7Qs9niZk6qRAphC_KDtKcIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/splash_background" />
+
+    <!-- You can insert your own image assets here -->
+    <!-- Optionally center a drawable logo for pre-Android 12 devices by uncommenting below and adding a drawable resource -->
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/splash_logo" />
+    </item> -->
+</layer-list>
